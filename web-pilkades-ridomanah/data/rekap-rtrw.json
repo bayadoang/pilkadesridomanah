@@ -1,0 +1,256 @@
+[
+  {
+    "rw": "001",
+    "rt": "001",
+    "kampung": "KP. PUTAT",
+    "l": 89,
+    "p": 78,
+    "total": 167,
+    "tps": [
+      "TPS-01",
+      "TPS-03"
+    ]
+  },
+  {
+    "rw": "001",
+    "rt": "002",
+    "kampung": "KP. TEMPURAN",
+    "l": 141,
+    "p": 141,
+    "total": 282,
+    "tps": [
+      "TPS-01",
+      "TPS-03"
+    ]
+  },
+  {
+    "rw": "002",
+    "rt": "001",
+    "kampung": "KP. POPONCOL",
+    "l": 51,
+    "p": 45,
+    "total": 96,
+    "tps": [
+      "TPS-01",
+      "TPS-02",
+      "TPS-03"
+    ]
+  },
+  {
+    "rw": "002",
+    "rt": "001",
+    "kampung": "KP. TEMPURAN",
+    "l": 57,
+    "p": 55,
+    "total": 112,
+    "tps": [
+      "TPS-01",
+      "TPS-02",
+      "TPS-03"
+    ]
+  },
+  {
+    "rw": "002",
+    "rt": "002",
+    "kampung": "KP. POPONCOL",
+    "l": 127,
+    "p": 125,
+    "total": 252,
+    "tps": [
+      "TPS-02",
+      "TPS-03"
+    ]
+  },
+  {
+    "rw": "003",
+    "rt": "001",
+    "kampung": "KP. POPONCOL",
+    "l": 134,
+    "p": 127,
+    "total": 261,
+    "tps": [
+      "TPS-02",
+      "TPS-03"
+    ]
+  },
+  {
+    "rw": "003",
+    "rt": "002",
+    "kampung": "KP. BAKAN SIRNA",
+    "l": 116,
+    "p": 105,
+    "total": 221,
+    "tps": [
+      "TPS-02",
+      "TPS-03",
+      "TPS-04"
+    ]
+  },
+  {
+    "rw": "003",
+    "rt": "002",
+    "kampung": "KP. POPONCOL",
+    "l": 1,
+    "p": 0,
+    "total": 1,
+    "tps": [
+      "TPS-02"
+    ]
+  },
+  {
+    "rw": "003",
+    "rt": "002",
+    "kampung": "KP. SENTUL",
+    "l": 0,
+    "p": 1,
+    "total": 1,
+    "tps": [
+      "TPS-04"
+    ]
+  },
+  {
+    "rw": "004",
+    "rt": "001",
+    "kampung": "KP. SENTUL",
+    "l": 148,
+    "p": 134,
+    "total": 282,
+    "tps": [
+      "TPS-03",
+      "TPS-04"
+    ]
+  },
+  {
+    "rw": "004",
+    "rt": "002",
+    "kampung": "KP. CILODONG",
+    "l": 62,
+    "p": 62,
+    "total": 124,
+    "tps": [
+      "TPS-03",
+      "TPS-04"
+    ]
+  },
+  {
+    "rw": "004",
+    "rt": "002",
+    "kampung": "KP. NAMBO",
+    "l": 3,
+    "p": 2,
+    "total": 5,
+    "tps": [
+      "TPS-03",
+      "TPS-04"
+    ]
+  },
+  {
+    "rw": "005",
+    "rt": "001",
+    "kampung": "KP. GAMBLOK",
+    "l": 113,
+    "p": 99,
+    "total": 212,
+    "tps": [
+      "TPS-03",
+      "TPS-04",
+      "TPS-05"
+    ]
+  },
+  {
+    "rw": "005",
+    "rt": "001",
+    "kampung": "KP. GAMLOK",
+    "l": 1,
+    "p": 0,
+    "total": 1,
+    "tps": [
+      "TPS-03"
+    ]
+  },
+  {
+    "rw": "005",
+    "rt": "002",
+    "kampung": "KP. GAMBLOK",
+    "l": 110,
+    "p": 100,
+    "total": 210,
+    "tps": [
+      "TPS-03",
+      "TPS-04",
+      "TPS-05"
+    ]
+  },
+  {
+    "rw": "006",
+    "rt": "001",
+    "kampung": "KP. BAKAN KALONG",
+    "l": 1,
+    "p": 1,
+    "total": 2,
+    "tps": [
+      "TPS-05"
+    ]
+  },
+  {
+    "rw": "006",
+    "rt": "001",
+    "kampung": "KP. CIENDOG",
+    "l": 61,
+    "p": 68,
+    "total": 129,
+    "tps": [
+      "TPS-03",
+      "TPS-04",
+      "TPS-05"
+    ]
+  },
+  {
+    "rw": "006",
+    "rt": "002",
+    "kampung": "KP. BABAKAN KONDANG",
+    "l": 7,
+    "p": 7,
+    "total": 14,
+    "tps": [
+      "TPS-03",
+      "TPS-05"
+    ]
+  },
+  {
+    "rw": "006",
+    "rt": "002",
+    "kampung": "KP. BAKAN KALONG",
+    "l": 36,
+    "p": 33,
+    "total": 69,
+    "tps": [
+      "TPS-03",
+      "TPS-05"
+    ]
+  },
+  {
+    "rw": "006",
+    "rt": "002",
+    "kampung": "KP. KARANG ANYAR",
+    "l": 8,
+    "p": 12,
+    "total": 20,
+    "tps": [
+      "TPS-03",
+      "TPS-05"
+    ]
+  },
+  {
+    "rw": "006",
+    "rt": "002",
+    "kampung": "KP. KARANG SARI",
+    "l": 14,
+    "p": 13,
+    "total": 27,
+    "tps": [
+      "TPS-03",
+      "TPS-05"
+    ]
+  }
+]

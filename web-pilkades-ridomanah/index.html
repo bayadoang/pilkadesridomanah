@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Info Pilkades Ridomanah 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <span>Provinsi Jawa Barat · Kabupaten Bekasi · Kecamatan Cibarusah · Desa Ridomanah</span>
+    <span>Masa bakti 2026–2034 · Pemungutan suara 20 September 2026</span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <img class="logo" id="logo" alt="Logo Panitia Pilkades Ridomanah" src="https://i.postimg.cc/pmPWGf9j/Gemini-Generated-Image-wzcdxmwzcdxmwzcd.png" />
+      <div class="brand">
+        <h1>INFO PILKADES RIDOMANAH 2026</h1>
+        <p>Panitia Pemilihan Kepala Desa Ridomanah · Kecamatan Cibarusah · Kabupaten Bekasi</p>
+      </div>
+      <div class="countdown" aria-live="polite">
+        <div class="label">Hitungan mundur pemungutan suara</div>
+        <div class="cd-grid">
+          <div class="cd-item"><strong id="cd-d">–</strong><span>Hari</span></div>
+          <div class="cd-item"><strong id="cd-h">–</strong><span>Jam</span></div>
+          <div class="cd-item"><strong id="cd-m">–</strong><span>Menit</span></div>
+          <div class="cd-item"><strong id="cd-s">–</strong><span>Detik</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main">
+    <div class="wrap">
+      <a href="#beranda" data-page="beranda" class="active">Beranda</a>
+      <a href="#cari-dps" data-page="cari-dps">Cari DPS</a>
+      <a href="#rekap" data-page="rekap">Rekap Pemilih</a>
+      <a href="#tps" data-page="tps">TPS &amp; Lokasi</a>
+      <a href="#calon" data-page="calon">Calon</a>
+      <a href="#panitia" data-page="panitia">Panitia</a>
+      <a href="#tahapan" data-page="tahapan">Tahapan</a>
+      <a href="#dokumen" data-page="dokumen">Dokumen</a>
+      <a href="/admin">Login panitia</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="beranda" class="page active">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="kicker">Pemilihan Kepala Desa Serentak</p>
+          <h2>Pemilihan Kepala Desa Ridomanah Tahun 2026</h2>
+          <p>Saat ini yang diumumkan adalah <strong>Daftar Pemilih Sementara (DPS)</strong>. Nama tambahan (DPTb) akan muncul di pencarian setelah dicatat panitia, lalu ditetapkan menjadi DPT sesuai tahapan.</p>
+          <div class="stage-pill" id="stage-now"><i></i> <span>Memuat tahapan berjalan…</span></div>
+        </div>
+        <div class="hero-side">
+          <div class="num" id="stat-total">–</div>
+          <div class="cap" id="stat-cap">Pemilih pada DPS Desa Ridomanah</div>
+          <div class="cap">5 TPS · 4 bakal calon terdaftar · Hari-H 20 September 2026</div>
+        </div>
+      </div>
+      <div class="note" id="data-status" style="margin:14px 0">Status data pemilih: DPS sedang diumumkan. DPTb dicatat 1–3 September 2026.</div>
+      <div class="stats">
+        <div class="stat"><b id="stat-l">–</b><span>Pemilih laki-laki</span></div>
+        <div class="stat"><b id="stat-p">–</b><span>Pemilih perempuan</span></div>
+        <div class="stat"><b id="stat-dptb">0</b><span>DPTb (tambahan)</span></div>
+        <div class="stat"><b>4</b><span>Bakal calon yang mendaftar</span></div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Sambutan panitia</h3>
+          <div id="sambutan"></div>
+        </div>
+        <div class="card">
+          <h3>Tahapan yang sedang berjalan</h3>
+          <ul class="timeline" id="tahapan-berjalan"></ul>
+          <p class="muted">Jadwal mengikuti penyesuaian tahapan SE-96/DPMD tanggal 23 Juli 2026.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cari-dps" class="page">
+      <div class="card">
+        <h3>Pencarian Daftar Pemilih Sementara</h3>
+        <p class="muted">Cari berdasarkan nama, NIK, atau nomor KK. Data bersumber dari DPS publik Desa Ridomanah 2026.</p>
+        <div class="search-box" style="margin-top:12px">
+          <input id="q-nama" placeholder="Nama pemilih" autocomplete="off" />
+          <input id="q-nik" placeholder="NIK (16 digit)" inputmode="numeric" maxlength="16" />
+          <input id="q-kk" placeholder="No. KK" inputmode="numeric" maxlength="16" />
+          <button class="btn" id="btn-cari" type="button">Cari</button>
+        </div>
+        <p class="muted" id="hasil-info" style="margin-top:10px"></p>
+        <div style="overflow:auto;margin-top:8px">
+          <table>
+            <thead>
+              <tr>
+                <th>Nama</th>
+                <th>NIK</th>
+                <th>No. KK</th>
+                <th>JK</th>
+                <th>Alamat</th>
+                <th>RT/RW</th>
+                <th>TPS</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="hasil-dps">
+              <tr><td colspan="8" class="empty">Masukkan nama, NIK, atau nomor KK, lalu tekan Cari.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="rekap" class="page">
+      <div class="card">
+        <h3>Rekap pemilih per RW</h3>
+        <div style="overflow:auto"><table><thead><tr><th>RW</th><th>Jumlah RT</th><th>Laki-laki</th><th>Perempuan</th><th>Total</th></tr></thead><tbody id="tbl-rw"></tbody></table></div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Rekap pemilih per RT / RW</h3>
+        <p class="muted">Dihitung dari data terbaru di server (DPS + DPTb + data baru).</p>
+        <div style="overflow:auto"><table><thead><tr><th>RW</th><th>RT</th><th>Kampung</th><th>L</th><th>P</th><th>Total</th><th>TPS</th></tr></thead><tbody id="tbl-rtrw"></tbody></table></div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Rekap pemilih per TPS</h3>
+        <div style="overflow:auto"><table><thead><tr><th>TPS</th><th>Lokasi</th><th>Laki-laki</th><th>Perempuan</th><th>Total</th></tr></thead><tbody id="tbl-tps-rekap"></tbody></table></div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Ringkasan pemutakhiran data</h3>
+        <div style="overflow:auto"><table><thead><tr><th>Keterangan</th><th>L</th><th>P</th><th>Total</th></tr></thead><tbody id="tbl-mutakhir"></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="tps" class="page">
+      <p class="note">Lokasi TPS sesuai data panitia. Titik di peta dapat dibuka melalui tautan Google Maps.</p>
+      <div class="tps-grid" id="tps-cards" style="margin-top:14px"></div>
+      <div class="card" style="margin-top:16px">
+        <h3>Daftar pemilih per TPS</h3>
+        <div class="search-box" style="grid-template-columns: 200px 1fr auto;margin-bottom:12px">
+          <select id="filter-tps"></select>
+          <input id="filter-nama-tps" placeholder="Saring nama di TPS ini" />
+          <button class="btn ghost" type="button" id="btn-filter-tps">Tampilkan</button>
+        </div>
+        <p class="muted" id="tps-list-info"></p>
+        <div style="overflow:auto">
+          <table>
+            <thead><tr><th>No</th><th>Nama</th><th>JK</th><th>Alamat</th><th>RT/RW</th></tr></thead>
+            <tbody id="tbl-pemilih-tps"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="calon" class="page">
+      <div class="note">Empat bakal calon telah mendaftar. Angka pada foto adalah <strong>nomor urut pendaftaran</strong>, bukan nomor urut surat suara. Setelah pengocokan, nomor urut akan diperbarui panitia.</div>
+      <div class="calon-grid" id="calon-cards" style="margin-top:16px"></div>
+    </section>
+
+    <section id="panitia" class="page">
+      <div class="card">
+        <h3>Bagan struktur Panitia Pemilihan Kepala Desa Ridomanah 2026</h3>
+        <div class="org" id="org"></div>
+      </div>
+    </section>
+
+    <section id="tahapan" class="page">
+      <div class="card">
+        <h3>Penyesuaian perubahan tahapan</h3>
+        <p class="muted">Sumber: Lampiran SE Bupati Bekasi Nomor 100.3.4.2/SE-96/DPMD tanggal 23 Juli 2026. Hari pemungutan suara: 20 September 2026. Pelantikan: 4 November 2026.</p>
+        <ul class="timeline" id="tahapan-all"></ul>
+      </div>
+    </section>
+
+    <section id="dokumen" class="page">
+      <div id="dokumen-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <strong>Panitia Pemilihan Kepala Desa Ridomanah Tahun 2026</strong><br />
+        Desa Ridomanah, Kecamatan Cibarusah, Kabupaten Bekasi, Jawa Barat
+      </div>
+      <div>
+        Data DPS bersifat informasi publik untuk keperluan pemilihan.<br />
+        <a href="/admin" style="color:#f4e6b5">Login panitia</a> · menu lain ditambahkan bertahap.
+      </div>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

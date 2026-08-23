@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Panitia · Pilkades Ridomanah 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <span>Halaman khusus Panitia Pemilihan — tidak untuk publik</span>
+    <span><a href="/" style="color:#f8ead0">Kembali ke situs warga</a></span>
+  </div>
+  <header class="site-header">
+    <div class="header-inner" style="grid-template-columns:1fr auto">
+      <div class="brand">
+        <h1>ADMIN PANITIA PILKADES</h1>
+        <p>Input pemilih DPS / DPTb · atur TPS · nomor daftar calon</p>
+      </div>
+      <div id="who" class="countdown" style="display:none">
+        <div class="label">Masuk sebagai</div>
+        <strong id="who-name"></strong>
+        <div style="margin-top:8px">
+          <button class="btn ghost" type="button" id="btn-logout" style="background:#fff">Keluar</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="login-box" class="card" style="max-width:420px;margin:24px auto">
+      <h3>Masuk panitia</h3>
+      <p class="muted">Hanya petugas yang berwenang dapat menambah atau mengubah data pemilih.</p>
+      <label>Username</label>
+      <input id="u" autocomplete="username" />
+      <label style="margin-top:10px;display:block">Kata sandi</label>
+      <input id="p" type="password" autocomplete="current-password" />
+      <p class="muted" id="login-err" style="color:#9b1c2e"></p>
+      <button class="btn" type="button" id="btn-login" style="margin-top:12px">Masuk</button>
+    </section>
+
+    <section id="dash" style="display:none">
+      <nav class="main" style="position:static;margin:0 -16px 16px;border-radius:0">
+        <div class="wrap">
+          <a href="#form" class="tab active" data-tab="form">Input pemilih</a>
+          <a href="#daftar" class="tab" data-tab="daftar">Daftar &amp; ubah</a>
+          <a href="#calon" class="tab" data-tab="calon">Calon</a>
+          <a href="#sandi" class="tab" data-tab="sandi">Kata sandi</a>
+        </div>
+      </nav>
+
+      <div id="tab-form" class="tab-page">
+        <div class="card">
+          <h3 id="form-title">Form input pemilih (Model A.1-PPKD)</h3>
+          <p class="muted">Isian mengikuti kolom Excel DPS. Setelah disimpan, nama otomatis masuk pencarian DPS warga dan daftar TPS yang dipilih.</p>
+          <form id="form-pemilih" class="form-excel">
+            <input type="hidden" id="f-id" />
+            <label>No. KK<input id="f-kk" inputmode="numeric" maxlength="16" required /></label>
+            <label>NIK<input id="f-nik" inputmode="numeric" maxlength="16" required /></label>
+            <label>Nama<input id="f-nama" required /></label>
+            <label>Tempat lahir<input id="f-tempat" /></label>
+            <label>Tanggal lahir<input id="f-tgl" type="date" /></label>
+            <label>Status perkawinan
+              <select id="f-kawin">
+                <option value="">—</option>
+                <option value="B">B (Belum kawin)</option>
+                <option value="S">S (Kawin)</option>
+                <option value="P">P (Cerai / duda / janda)</option>
+              </select>
+            </label>
+            <label>Jenis kelamin
+              <select id="f-jk" required>
+                <option value="L">Laki-laki</option>
+                <option value="P">Perempuan</option>
+              </select>
+            </label>
+            <label>Alamat / kampung<input id="f-alamat" required /></label>
+            <label>RT<input id="f-rt" maxlength="3" required /></label>
+            <label>RW<input id="f-rw" maxlength="3" required /></label>
+            <label>Disabilitas<input id="f-dis" placeholder="Kosongkan jika tidak ada" /></label>
+            <label>Keterangan<input id="f-ket" placeholder="Contoh: DPTb / pindah TPS" /></label>
+            <label>TPS tujuan
+              <select id="f-tps" required></select>
+            </label>
+            <label>Jenis daftar
+              <select id="f-sumber">
+                <option value="DATA_BARU">Data baru → masuk DPS 2026</option>
+                <option value="DPTb">DPTb (daftar pemilih tambahan)</option>
+                <option value="DPS">DPS (perbaikan / pindah TPS)</option>
+              </select>
+            </label>
+            <div class="form-actions">
+              <button class="btn" type="submit">Simpan ke DPS &amp; TPS</button>
+              <button class="btn ghost" type="button" id="btn-reset">Form baru</button>
+            </div>
+          </form>
+          <p id="form-msg" class="muted"></p>
+        </div>
+      </div>
+
+      <div id="tab-daftar" class="tab-page" style="display:none">
+        <div class="card">
+          <h3>Cari data untuk diubah</h3>
+          <div class="search-box" style="grid-template-columns:1fr 180px auto">
+            <input id="q-admin" placeholder="Nama / NIK / KK" />
+            <select id="q-tps"><option value="">Semua TPS</option></select>
+            <button class="btn" type="button" id="btn-q">Cari</button>
+          </div>
+          <div style="overflow:auto;margin-top:12px">
+            <table>
+              <thead><tr><th>Nama</th><th>NIK</th><th>TPS</th><th>Jenis</th><th></th></tr></thead>
+              <tbody id="tbl-admin"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-calon" class="tab-page" style="display:none">
+        <div class="card">
+          <h3>Bakal calon (urutan pendaftaran)</h3>
+          <p class="muted">Nomor di situs warga saat ini adalah nomor daftar. Setelah pengocokan, isi nomor urut — tampilan publik akan mengikuti nomor urut.</p>
+          <div id="calon-admin"></div>
+        </div>
+      </div>
+
+      <div id="tab-sandi" class="tab-page" style="display:none">
+        <div class="card" style="max-width:480px">
+          <h3>Ganti kata sandi</h3>
+          <label>Kata sandi lama</label>
+          <input id="pw-lama" type="password" />
+          <label style="display:block;margin-top:8px">Kata sandi baru</label>
+          <input id="pw-baru" type="password" />
+          <p id="pw-msg" class="muted"></p>
+          <button class="btn" type="button" id="btn-pw" style="margin-top:10px">Simpan sandi</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+{
+  "panitia": [
+    {"jabatan": "Ketua", "nama": "Dede Tunggaljaya", "foto": "https://i.postimg.cc/K4g8RvSw/KETUA.jpg"},
+    {"jabatan": "Wakil Ketua", "nama": "Imasturoh", "foto": "https://i.postimg.cc/WhLbrLsV/WAKIL-KETUA.jpg"},
+    {"jabatan": "Sekretaris", "nama": "Muslihudin", "foto": "https://i.postimg.cc/mhFgt2fK/SEKRETARIS.jpg"},
+    {"jabatan": "Bendahara", "nama": "Endang HB Sunta", "foto": "https://i.postimg.cc/Dmbw8ykC/BENDAHARA-ezgif-com-jpg-to-png-converter.png"},
+    {"jabatan": "Seksi 1", "nama": "Fikri Maulana", "foto": "https://i.postimg.cc/N5qfTqBN/SEKSI-1.jpg"},
+    {"jabatan": "Seksi 2", "nama": "Puloh", "foto": "https://i.postimg.cc/mtf2MfBn/SEKSI-2.jpg"},
+    {"jabatan": "Staf", "nama": "Saepuloh", "foto": "https://i.postimg.cc/WhLbrLTx/STAF.png"}
+  ],
+  "calon": [
+    {"nomor": 1, "nama": "Bakal Calon 1", "status": "Mendaftar — nomor urut belum ditetapkan"},
+    {"nomor": 2, "nama": "Bakal Calon 2", "status": "Mendaftar — nomor urut belum ditetapkan"},
+    {"nomor": 3, "nama": "Bakal Calon 3", "status": "Mendaftar — nomor urut belum ditetapkan"},
+    {"nomor": 4, "nama": "Bakal Calon 4", "status": "Mendaftar — nomor urut belum ditetapkan"}
+  ],
+  "sambutan": [
+    "Bismillahirrohmanirrohim, Assalamu’alaikum Warahmatullahi Wabarakatuh, Salam sejahtera bagi kita semua, Om Swastiastu, Namo Buddhaya, Salam Kebajikan.",
+    "Atas nama Panitia Pemilihan Kepala Desa (Pilkades) Ridomanah Tahun 2026, kami mengucapkan selamat datang di pesta demokrasi Desa Ridomanah.",
+    "Kami bertekad menjalankan seluruh tahapan dengan prinsip transparansi, adil, netral, profesional, dan bertanggung jawab. Perbedaan pilihan adalah hal lumrah, namun persaudaraan dan kerukunan warga Ridomanah harus selalu diutamakan.",
+    "Gunakan hak pilih Anda dengan bijaksana pada hari pemungutan suara, Minggu, 20 September 2026."
+  ],
+  "rekapMutakhir": [
+    {"keterangan": "DP4 Tahun 2024", "l": 1223, "p": 1165, "total": 2388},
+    {"keterangan": "Data baru", "l": 137, "p": 134, "total": 271},
+    {"keterangan": "TMS 1 Meninggal", "l": 42, "p": 60, "total": 102},
+    {"keterangan": "TMS 4 Pindah domisili", "l": 37, "p": 34, "total": 71},
+    {"keterangan": "Ubah data", "l": 22, "p": 31, "total": 53},
+    {"keterangan": "Usia 17 tahun", "l": 24, "p": 25, "total": 49},
+    {"keterangan": "Gangguan jiwa", "l": 1, "p": 0, "total": 1},
+    {"keterangan": "Disabilitas (rekap)", "l": 6, "p": 7, "total": 13},
+    {"keterangan": "DPS 2026 (hasil perbaikan)", "l": 1280, "p": 1208, "total": 2488}
+  ],
+  "tahapan": [
+    {"fase": "Persiapan", "no": 1, "nama": "BPD memberitahukan berakhirnya masa jabatan Kepala Desa", "mulai": "2026-05-02", "selesai": "2026-05-02"},
+    {"fase": "Persiapan", "no": 2, "nama": "Pembentukan Panitia Pemilihan Kepala Desa tingkat Desa oleh BPD", "mulai": "2026-05-03", "selesai": "2026-05-12"},
+    {"fase": "Persiapan", "no": 3, "nama": "Penerbitan keputusan BPD tentang pembentukan Panpilkades", "mulai": "2026-05-13", "selesai": "2026-05-13"},
+    {"fase": "Persiapan", "no": 4, "nama": "Laporan masa akhir jabatan Kepala Desa kepada Bupati", "mulai": "2026-05-03", "selesai": "2026-06-02"},
+    {"fase": "Persiapan", "no": 5, "nama": "Perencanaan biaya Pemilihan Kepala Desa oleh Panpilkades melalui Camat", "mulai": "2026-06-11", "selesai": "2026-07-23"},
+    {"fase": "Persiapan", "no": 6, "nama": "Persetujuan biaya pemilihan Kepala Desa dari Bupati", "mulai": "2026-06-12", "selesai": "2026-07-24"},
+    {"fase": "Pemutakhiran data", "no": 7, "nama": "Pengumuman pembentukan Petugas Pemutakhiran Data Pemilih (PPDP)", "mulai": "2026-07-27", "selesai": "2026-07-27"},
+    {"fase": "Pemutakhiran data", "no": 8, "nama": "Pembentukan PPDP", "mulai": "2026-07-27", "selesai": "2026-07-28"},
+    {"fase": "Pemutakhiran data", "no": 9, "nama": "Penetapan dan pembekalan PPDP", "mulai": "2026-07-29", "selesai": "2026-07-29"},
+    {"fase": "Pemutakhiran data", "no": 10, "nama": "Pencocokan dan penelitian data pemilih oleh PPDP", "mulai": "2026-07-29", "selesai": "2026-08-14"},
+    {"fase": "Pencalonan", "no": 11, "nama": "Pengumuman pendaftaran calon Kepala Desa", "mulai": "2026-07-27", "selesai": "2026-07-27"},
+    {"fase": "Pencalonan", "no": 12, "nama": "Pendaftaran bakal calon Kepala Desa", "mulai": "2026-07-28", "selesai": "2026-08-06"},
+    {"fase": "Pencalonan", "no": 13, "nama": "Penelitian keabsahan administrasi, kelengkapan persyaratan, dan klarifikasi bakal calon", "mulai": "2026-08-06", "selesai": "2026-09-04"},
+    {"fase": "Pemutakhiran data", "no": 14, "nama": "Penyusunan DPS hasil pemutakhiran data pemilih dan TPS sementara", "mulai": "2026-08-18", "selesai": "2026-08-20"},
+    {"fase": "Pemutakhiran data", "no": 15, "nama": "Pengumuman Daftar Pemilih Sementara (DPS)", "mulai": "2026-08-21", "selesai": "2026-08-26"},
+    {"fase": "Pemutakhiran data", "no": 16, "nama": "Usulan perbaikan DPS", "mulai": "2026-08-27", "selesai": "2026-08-31"},
+    {"fase": "Pemutakhiran data", "no": 17, "nama": "Pencatatan Daftar Pemilih Tambahan (DPTb)", "mulai": "2026-09-01", "selesai": "2026-09-03"},
+    {"fase": "Pemutakhiran data", "no": 18, "nama": "Pengumuman DPTb", "mulai": "2026-09-04", "selesai": "2026-09-08"},
+    {"fase": "Pencalonan", "no": 19, "nama": "Pengumuman hasil administrasi bakal calon Kepala Desa", "mulai": "2026-09-07", "selesai": "2026-09-07"},
+    {"fase": "Pencalonan", "no": 20, "nama": "Tanggapan masukan masyarakat dan penyelesaian pengaduan hasil administrasi", "mulai": "2026-09-07", "selesai": "2026-09-09"},
+    {"fase": "Pencalonan", "no": 21, "nama": "Penetapan calon Kepala Desa dan penetapan nomor urut", "mulai": "2026-09-09", "selesai": "2026-09-09"},
+    {"fase": "Pencalonan", "no": 22, "nama": "Pengumuman nomor urut calon Kepala Desa", "mulai": "2026-09-09", "selesai": "2026-09-10"},
+    {"fase": "Pemutakhiran data", "no": 23, "nama": "Rapat pleno penetapan Daftar Pemilih Tetap (DPT)", "mulai": "2026-09-10", "selesai": "2026-09-14"},
+    {"fase": "Persiapan TPS", "no": 24, "nama": "Pengumuman pembentukan KPPS", "mulai": "2026-09-10", "selesai": "2026-09-10"},
+    {"fase": "Persiapan TPS", "no": 25, "nama": "Pembentukan KPPS", "mulai": "2026-09-10", "selesai": "2026-09-11"},
+    {"fase": "Kampanye", "no": 26, "nama": "Rapat persiapan kampanye", "mulai": "2026-09-11", "selesai": "2026-09-11"},
+    {"fase": "Persiapan TPS", "no": 27, "nama": "Penetapan dan pembekalan KPPS", "mulai": "2026-09-14", "selesai": "2026-09-14"},
+    {"fase": "Persiapan TPS", "no": 28, "nama": "Penyusunan titik lokasi TPS", "mulai": "2026-09-14", "selesai": "2026-09-15"},
+    {"fase": "Kampanye", "no": 29, "nama": "Pelaksanaan kampanye", "mulai": "2026-09-14", "selesai": "2026-09-16"},
+    {"fase": "Persiapan TPS", "no": 30, "nama": "Pengumuman hari, tanggal, waktu, dan alamat TPS kepada pemilih", "mulai": "2026-09-15", "selesai": "2026-09-15"},
+    {"fase": "Kampanye", "no": 31, "nama": "Masa tenang", "mulai": "2026-09-17", "selesai": "2026-09-19"},
+    {"fase": "Pelaksanaan", "no": 32, "nama": "Pemungutan suara", "mulai": "2026-09-20", "selesai": "2026-09-20"},
+    {"fase": "Pelaksanaan", "no": 33, "nama": "Penghitungan hasil pemungutan suara", "mulai": "2026-09-20", "selesai": "2026-09-21"},
+    {"fase": "Penetapan", "no": 34, "nama": "Penetapan calon Kepala Desa terpilih oleh Panpilkades", "mulai": "2026-09-21", "selesai": "2026-09-21"},
+    {"fase": "Penetapan", "no": 35, "nama": "Laporan Panpilkades mengenai calon terpilih kepada BPD", "mulai": "2026-09-21", "selesai": "2026-09-29"},
+    {"fase": "Penetapan", "no": 36, "nama": "Laporan BPD mengenai calon terpilih kepada Bupati", "mulai": "2026-09-21", "selesai": "2026-09-29"},
+    {"fase": "Penetapan", "no": 37, "nama": "Penyelesaian perselisihan hasil oleh Panitia tingkat Kabupaten", "mulai": "2026-09-22", "selesai": "2026-11-02"},
+    {"fase": "Penetapan", "no": 38, "nama": "Proses penerbitan SK Kepala Desa terpilih oleh Bupati", "mulai": "2026-09-22", "selesai": "2026-11-02"},
+    {"fase": "Penetapan", "no": 39, "nama": "Pelantikan Kepala Desa terpilih oleh Bupati / pejabat yang ditunjuk", "mulai": "2026-11-04", "selesai": "2026-11-04"}
+  ],
+  "dokumen": [
+    {
+      "nomor": "100.3.4.2/SE-96/DPMD",
+      "tanggal": "23 Juli 2026",
+      "judul": "Penyesuaian Perubahan Tahapan Pemilihan Kepala Desa Serentak Masa Bakti 2026–2034",
+      "isi": "Surat Edaran Plt. Bupati Bekasi dr. Asep Surya Atmaja yang menyesuaikan SE 100.3.4.2/SE-43/DPMD tanggal 31 Maret 2026. Jadwal pemutakhiran data, DPS, pencalonan, KPPS, kampanye, dan pemungutan suara mengikuti lampiran SE ini. Hari pemungutan suara tetap 20 September 2026; pelantikan 4 November 2026."
+    },
+    {
+      "nomor": "100.3.4.2/SE-97/DPMD",
+      "tanggal": "23 Juli 2026",
+      "judul": "Pedoman Teknis Pelaksanaan Tahapan Pilkades Serentak Secara Konvensional dan Elektronik/Digital Masa Bakti 2026–2034",
+      "isi": "Pedoman teknis bagi kecamatan, desa, BPD, Panpilkades, PPDP, dan KPPS. Mencakup persiapan, pemutakhiran data pemilih, syarat dan pendaftaran bakal calon, kampanye, pemungutan dan penghitungan suara, hingga pelantikan, berpedoman pada LUBER JURDIL."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "kode": "TPS-01",
+    "nama": "TPS 01",
+    "lokasi": "Kp. Tempuran RT 001 / RW 002",
+    "maps": "https://maps.app.goo.gl/kakQsTdo5MPgECHS6",
+    "l": 264,
+    "p": 236,
+    "total": 500
+  },
+  {
+    "kode": "TPS-02",
+    "nama": "TPS 02",
+    "lokasi": "Kp. Poponcol RT 002 / RW 002",
+    "maps": "https://maps.app.goo.gl/xpKRqUo7TRQxtPKS8",
+    "l": 258,
+    "p": 241,
+    "total": 499
+  },
+  {
+    "kode": "TPS-03",
+    "nama": "TPS 03",
+    "lokasi": "Halaman Kantor Desa Ridomanah",
+    "maps": "https://maps.app.goo.gl/otDsLJWGRuULTB6y5",
+    "l": 241,
+    "p": 248,
+    "total": 489
+  },
+  {
+    "kode": "TPS-04",
+    "nama": "TPS 04",
+    "lokasi": "Kp. Sentul RT 001 / RW 004",
+    "maps": "https://maps.app.goo.gl/14KAE2PJvn4MgeCq9",
+    "l": 260,
+    "p": 240,
+    "total": 500
+  },
+  {
+    "kode": "TPS-05",
+    "nama": "TPS 05",
+    "lokasi": "Kp. Gamblok RT 001 / RW 005",
+    "maps": "https://maps.app.goo.gl/62MyC1TR83Ru89hCA",
+    "l": 257,
+    "p": 243,
+    "total": 500
+  }
+]
